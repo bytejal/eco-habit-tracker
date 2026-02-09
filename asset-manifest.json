@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/eco-habit-tracker/static/css/main.e6c13ad2.css",
+    "main.js": "/eco-habit-tracker/static/js/main.f503ce2d.js",
+    "static/js/453.b371df27.chunk.js": "/eco-habit-tracker/static/js/453.b371df27.chunk.js",
+    "index.html": "/eco-habit-tracker/index.html",
+    "main.e6c13ad2.css.map": "/eco-habit-tracker/static/css/main.e6c13ad2.css.map",
+    "main.f503ce2d.js.map": "/eco-habit-tracker/static/js/main.f503ce2d.js.map",
+    "453.b371df27.chunk.js.map": "/eco-habit-tracker/static/js/453.b371df27.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f503ce2d.js"
+  ]
+}
